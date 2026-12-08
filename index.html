@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Head Neck Proprioception and Measurement — VR Assessment Suite</title>
+  <style>
+    :root { --bg:#0d1424; --card:#141f36; --text:#e8eefc; --muted:#9fb0d0; --accent:#38bdf8; --accent2:#34d399; --border:#243556; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    header { background:linear-gradient(135deg,#0f2242 0%,#122e54 100%); border-bottom:1px solid var(--border); padding:3rem 1.5rem; text-align:center; }
+    header h1 { margin:0 0 .5rem; font-size:2.1rem; color:#fff; }
+    header p { margin:0 auto; max-width:680px; color:var(--muted); font-size:1.05rem; }
+    nav { display:flex; justify-content:center; gap:1.25rem; margin-top:1.5rem; flex-wrap:wrap; }
+    nav a { color:var(--accent); text-decoration:none; font-weight:600; padding:.45rem 1rem; border:1px solid var(--border); border-radius:8px; background:rgba(56,189,248,.08); }
+    nav a:hover { background:rgba(56,189,248,.18); }
+    main { max-width:860px; margin:2rem auto; padding:0 1.5rem 4rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.25rem; margin:1.5rem 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.4rem; }
+    .card h3 { margin-top:0; color:var(--accent); }
+    .badge { display:inline-block; font-size:.8rem; font-weight:600; padding:.2rem .6rem; border-radius:999px; background:rgba(52,211,153,.15); color:var(--accent2); margin-bottom:.6rem; }
+    footer { text-align:center; color:var(--muted); font-size:.9rem; border-top:1px solid var(--border); padding:2rem 1rem; }
+    footer a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Head Neck Proprioception and Measurement</h1>
+    <p>Free standalone virtual reality head &amp; neck movement tracking, proprioception training, and range-of-motion measurement suite for Meta Quest and HTC VIVE XR Elite.</p>
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support &amp; Controls</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="card">
+        <span class="badge">Module 1</span>
+        <h3>Pattern Tracing</h3>
+        <p>80 unique contiguous single-stroke patterns across 10 complexity levels on a spherical sky-dome. Measures head-aimed tracing accuracy, completion coverage, smoothness, and time with CSV &amp; overlay PNG output.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Module 2</span>
+        <h3>Target Shoot</h3>
+        <p>Head-aimed 3D spherical target acquisition with 3D spatial audio cues, adjustable difficulty presets, and reaction/accuracy logging.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Module 3</span>
+        <h3>Neck Range of Motion</h3>
+        <p>3D head-tracked flexion, extension, axial rotation, frontal-plane side flexion, polar ROM envelope area, and optional left-trigger pain rating (0–10 in 0.5 steps) with heatmap visualization.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>100% Offline &amp; Local Data Storage</h3>
+      <p><strong>Head Neck Proprioception and Measurement</strong> runs completely offline. Session CSV summaries and PNG plots are saved only to the headset's local application storage directory and are never transmitted over the internet. See our <a href="privacy.html" style="color:#38bdf8;">Privacy Policy</a> for complete details.</p>
+      <p style="color:#9fb0d0;font-size:.92rem;margin-bottom:0;"><strong>Disclaimer:</strong> This software is a movement tracking, measurement, and training tool intended for educational, research, and general wellness/exercise exploration. It is not a certified medical device and does not diagnose, treat, cure, or prevent any medical condition.</p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Rod Whiteley &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="support.html">Support</a> &middot; Contact: <a href="mailto:whiteley.rod@gmail.com">whiteley.rod@gmail.com</a>
+  </footer>
+</body>
+</html>
