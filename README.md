@@ -1,6 +1,6 @@
-# Head Neck Proprioception and Measurement — Public Documentation & Privacy Policy
+# Head Neck Proprioception and Range of Motion — Public Documentation & Privacy Policy
 
-This repository hosts the public GitHub Pages site for **Head Neck Proprioception and Measurement** (Meta Horizon Store & HTC VIVEPORT):
+This repository hosts the public GitHub Pages site for **Head Neck Proprioception and Range of Motion** (Meta Horizon Store & HTC VIVEPORT):
 
 - **Overview:** https://whiteleyrod.github.io/xrtrace-docs/
 - **Privacy Policy:** https://whiteleyrod.github.io/xrtrace-docs/privacy.html
